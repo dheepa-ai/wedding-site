@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/auth/login", "destination": "/api/auth" },
+    { "source": "/api/auth/verify", "destination": "/api/auth" },
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
